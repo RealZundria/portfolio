@@ -12,4 +12,4 @@ Even though I'm just at the start of my journey, this site provides a first impr
 
 - HTML
 - CSS
-- (JavaScript — coming soon)
+- JavaScript

@@ -61,6 +61,7 @@ section p {
 ul {
     margin-left: 40px;
     margin-top: 15px;
+    list-style: none;
 }
 
 li {
@@ -87,17 +88,44 @@ a:hover {
     opacity: 0.8;
 }
 
-/* ===== RESPONSIVE ===== */
+/* ===== SCROLL-TO-TOP BUTTON ===== */
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: var(--accent-gold);
+    color: var(--bg-dark);
+    border: none;
+    border-radius: 50%;
+    font-size: 1.8rem;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-to-top:hover {
+    background-color: #c9a227;
+    transform: scale(1.1);
+}
+
 @media (max-width: 600px) {
-    h1 {
-        font-size: 1.8rem;
-    }
-    
-    h2 {
-        font-size: 1.4rem;
-    }
-    
-    section {
-        padding: 20px;
+    .scroll-to-top {
+        width: 45px;
+        height: 45px;
+        bottom: 20px;
+        right: 20px;
+        font-size: 1.3rem;
     }
 }
