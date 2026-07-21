@@ -1,0 +1,103 @@
+/* ===== GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-dark: #1a1a1a;
+    --text-light: #e8e8e8;
+    --accent-gold: #d4af37;
+    --border-gray: #2a2a2a;
+}
+
+/* ===== BODY ===== */
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    padding: 40px 20px;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    font-size: 2.5rem;
+    color: var(--accent-gold);
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-size: 1.8rem;
+    color: var(--accent-gold);
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+/* ===== SECTIONS ===== */
+section {
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    border-bottom: 1px solid var(--border-gray);
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text-light);
+    margin-bottom: 15px;
+}
+
+/* ===== LISTS ===== */
+ul {
+    margin-left: 40px;
+    margin-top: 15px;
+}
+
+li {
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+li::before {
+    content: "→ ";
+    color: var(--accent-gold);
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* ===== LINKS (Falls später welche hinzugefügt werden) ===== */
+a {
+    color: var(--accent-gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent-gold);
+    transition: 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.8;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+    
+    h2 {
+        font-size: 1.4rem;
+    }
+    
+    section {
+        padding: 20px;
+    }
+}
